@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Just letting you know Iya</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div style="display:flex;justify-content:center;align-items:center;margin-top:40px;">
+        <button id="playMusicBtn" style="padding:14px 32px;font-size:1.1em;border-radius:8px;background:#a259c6;color:#fff;border:none;box-shadow:0 2px 8px #a259c6;cursor:pointer;">Click for a better experience</button>
+    </div>
+    <audio id="bgMusic" src="DANIEL - 은방울 (Lily of the Valley).mp3" loop></audio>
+    <script>
+    document.getElementById('playMusicBtn').onclick = function() {
+        document.getElementById('bgMusic').play();
+        document.getElementById('loveText').style.display = 'block';
+        this.style.display = 'none';
+    };
+    </script>
+    <p>Welp im bored so i coded this for you</p>
+    <h1>Youre my Everything 🥰 <3 </h1>
+    <script src="script.js"></script>
+    <div id="hearts-container"></div>
+    <div class="main-card">
+        <h1 id="loveText" style="display:none;">I love You so much</h1>
+    </div>
+    <div class="reasons-section">
+        <h2 style="color:#fff;text-align:center;margin-bottom:18px;">Mga reasons ko kung bakit ko sya mahal</h2>
+        <ul style="max-width:500px;margin:0 auto 32px auto;padding:0 18px 0 32px;color:#fff;font-size:1.08em;line-height:1.7;background:rgba(162,89,198,0.10);border-radius:12px;box-shadow:0 2px 8px #a259c6;">
+            <li>Siyempre, siya ang nagiging lakas ko – When I'm feeling down or lost, she's the one who lifts me up. Her support is something I can't take for granted.</li>
+            <li>Yung mga simpleng moments with her, priceless – Kahit sa mga simpleng bagay, like watching a movie or just talking about our day, it feels so special because she's the one I’m sharing it with.</li>
+            <li>She understands me like no one else – Parang kahit words can't explain, she knows exactly how I feel. There's a deep connection that no one else can give me.</li>
+            <li>She makes me a better version of myself – Laging may encouragement at inspiration galing sa kanya. She pushes me to do better and to reach for things I never thought I could.</li>
+            <li>She's my peace – Ang mga moments with her feel like home. No matter how chaotic life gets, when I’m with her, everything just makes sense.</li>
+            <li>Laughter and joy – Her sense of humor lightens up my days. Kahit pagod na ako, isang ngiti o tawa niya lang, okay na ako.</li>
+            <li>Her love gives me purpose – I’ve never felt so motivated to be the best version of myself. Her love gives me purpose and direction in life.</li>
+            <li>She's my safe space – I feel like I can be my true self with her. I can be vulnerable, and she’ll always be there to listen and support me without judgment.</li>
+            <li>Sobrang galing niyang mag-care – She really shows how much she cares, whether it’s through small gestures or just checking up on me. She makes me feel so valued.</li>
+            <li>She makes life better – With her, everything feels more colorful. From the big moments to the small, she makes life feel so much richer.</li>
+        </ul>
+    </div>
+    <div class="image-section">
+        <img src="knight_and_lady.jpg" alt="Knight and Lady">
+        <div class="caption">this could be us🥰</div>
+    </div>
+    <body class="blend-bg">
+</body>
+</html>
